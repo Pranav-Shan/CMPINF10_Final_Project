@@ -1,7 +1,7 @@
 # CMPINF 0010 Final Project - Fall 2026
 
 ## Team Info:
-Canvas Group Number = Final Project **9**
+Canvas Group Number = Final Project **9**<br>
 Team Name = KMS
 
 
