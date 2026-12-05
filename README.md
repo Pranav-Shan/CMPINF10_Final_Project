@@ -6,13 +6,13 @@ Team Name = KMS
 
 
 #### Members:
-Valerie = xavanium@gmail.com / jck158@pitt.edu<br>
-Spencer = slm331@pitt.edu / slmiller121@icloud.com<br>
+Valerie Kuttler = xavanium@gmail.com / jck158@pitt.edu<br>
+Spencer Miller = slm331@pitt.edu / slmiller121@icloud.com<br>
 Pranav Shanmugavelu = msg2pranav@gmail.com / pms94@pitt.edu<br>
 
-Valerie Notebook = Valerie/Fast_Food.ipynb<br>
+Valerie Notebook = Valerie/Bonus.ipynb<br>
 Spencer Notebook = Spencer Miller/Gun_Ownership.ipynb<br>
-Pranav Notebook = pranav/Pranav_Notebook.ipynb<br>
+Pranav Notebook = pranav/Pranav_Notebook.ipynb & pranav/Fast_Food.ipynb<br>
 
 ## Data Sets:
 All the data sets were found through the WPRDC (https://www.wprdc.org/en)<br>
